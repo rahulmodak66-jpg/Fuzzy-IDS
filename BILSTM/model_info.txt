@@ -1,0 +1,4 @@
+Model: BILSTM
+Input Shape: (1, 39)
+Number of Classes: 8
+Classes: ['BENIGN', 'BRUTE_FORCE', 'DDOS', 'DOS', 'MIRAI', 'RECON', 'SPOOFING', 'WEB_BASED']
